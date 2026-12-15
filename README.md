@@ -56,7 +56,8 @@ The project includes 13 SQL queries exploring:
 * Visual style comparisons
 * Aggregated performance metrics using joins, aggregations, ORDER BY, and GROUP BY statements
 
-SQL query files will be included in this repository.
+[View SQL Analysis]
+(consumer_engagement_analysis.sql) 
 
 Project Scope
 
