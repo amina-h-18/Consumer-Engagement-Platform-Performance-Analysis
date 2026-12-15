@@ -12,7 +12,7 @@ Tools & Technologies
 * Power BI: Interactive dashboard development and data visualization.
 * DBeaver: SQL database management and query execution.
 
-[View Excel Workbook](./Consumer%20Engagement%20Data.xlsx) 
+[View Excel Workbook](./consumer_engagement_data.xlsx) 
 
 Methodology
 
