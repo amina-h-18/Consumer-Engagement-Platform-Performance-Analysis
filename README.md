@@ -12,6 +12,8 @@ Tools & Technologies
 * Power BI: Interactive dashboard development and data visualization.
 * DBeaver: SQL database management and query execution.
 
+[View Excel Workbook](./Consumer%20Engagement%20Data.xlsx) 
+
 Methodology
 
 1. Designed and published baking and latte content across Instagram and TikTok.
